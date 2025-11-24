@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello World</title>
+  <link href='stye.css' rel='stylesheet'>
+  <link href='new.css' rel='stylesheet'>
+</head>
+<body>
+  
+  <div class="container">
+    <header class="main-header">
+      <div class="logo">Portofolio</div>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="proyek">Proyek</a>
+        <a href="tentang">Tentang</a>
+        <a href="kontak">Kontak</a>
+      </nav>
+    </header>
+      <main>
+        <section id="home" class="hero">
+          <h1>Hello, Saya Dip.</h1>
+          <p class="subjudul">seorang web developer & desain grafis</p>
+          <a href="#proyek" class="cta-button">lihat karya saya</a>
+        </section>
+      </main>
+      <section id="proyek" class="project-galery">
+        <h2 class="section-title">Proyek Terbaru Saya</h2>
+        <div class="project-gird">
+          <div class="project-card">
+            <img src="https://res.cloudinary.com/do0dridyr/image/upload/v1759203078/c6f95cff-5370-4d35-8a48-c9aba12fc0fa.png" 
+            alt="Proyek 1">
+            <h3>Desain Web Sekolah</h3>
+            <p>Membuat desain ulang website untuk sekolah dengan tampilan modern dan inofatif.</p>
+          </div>
+          <div class="project-card">
+            <img src="https://res.cloudinary.com/do0dridyr/image/upload/v1759203186/7f4ce76a-5ae7-4f0d-bbab-0d7cc74c08b3" 
+            alt="Proyek 2">
+            <h3>Aplikasi Kasir Toko</h3>
+            <p>Membangun aplikasi kasir sederhana (Poin of Sale) menggunakan HTML, CSS, dan JavaScript.</p>
+          </div>
+          <div class="project-card">
+            <img src="https://res.cloudinary.com/do0dridyr/image/upload/v1759203443/71e5634f-ca5c-45be-a586-b64de01d0e47.png"
+            alt="Proyek 3">
+            <h3>Portofolio Fotografi</h3>
+            <p>Sebuah website galeri untuk menampilkan hasil karya fotografi dengan layout yang clean.</p>
+          </div>
+        </div>
+      </section>
+      <section id="tentang" class="content-area">
+        <article class="about-me">
+          <h2 class="section-title">Tentang Saya</h2>
+          <p>Saya adalah seorang siswa jurusan Rekayasa Pernagkat Lunak (RPL). Saya memiliki minat besar dalam
+             dunia pengembangan web, terutama pada bagian front-end. saya senang belajar hal baru terkait 
+             teknologi dan desain untuk menciptakan website yang fungsional dan menarik.</p>
+        </article>
+        <aside class="skills">
+          <h3 class="sidebar-title"></h3>
+          <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript Dasar</li>
+            <li>Desain UI/UX (FIgma)</li>
+            <li>MySQL</li>
+          </ul>
+        </aside>
+      </section>
+      <section id="kontak" class="contact-section">
+        <h2 class="section-title">Hubungi saya</h2>
+        <form class="contact-form">
+          <div class="form-grup">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" required>
+          </div>
+          <div class="form-grup">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-grup">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="cta-button">Kirim pesan</button>
+          </div>
+        </form>
+        <footer class="main-footer">
+          <p>&copy; 2025 - Dip. Dibuat dengan penuh semangat</p>
+        </footer>
+      </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between; /* logo kiri - menu kanan */
+      align-items: center;           /* biar sejajar tengah */
+      padding: 15px 30px;
+      background-color: #333;
+      color: white;
+    }
+
+    .logo { 
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .menu {
+      display: flex;
+      gap: 20px;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .menu a:hover {
+      color: #00bcd4;
+    }
+
+    .box {
+    background:#f2f2f2;
+    border: 1px solid #cfcfcf;
+    padding: 12px;
+    text-align: center;
+    border-radius: 8px;
+    }
+
+    .cards {
+        display: flex;
+    }
+
+    .viewport {
+        min-height: 100vh;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .pricing {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+        gap:12px
+    }
+    .plan { flex:1;
+
+      
+}

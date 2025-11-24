@@ -1,0 +1,122 @@
+.project-galery{
+    padding: 40px;
+}
+
+.section-title{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 20px;
+    color: #333;
+    font-weight: bold;
+}
+
+.project-gird{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;   
+}
+
+.project-card{
+    width: 300px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.01);
+}
+
+.project-card:hover{
+    transform: translateY(-5x);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.01);
+}
+
+.project-card img{
+    width: 100%;
+  display: block;
+}
+
+.project-card h3{
+    margin-top: 15px;
+    padding: 0 15px;
+    font-weight: bold;
+}
+
+.project-card p{
+    padding: 0 15px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.content-area{
+    display: flex;
+    padding: 40px; 
+}
+
+.about-me{
+    flex: 3;
+   
+}
+
+.skills{
+    flex: 1;
+    margin-left: 30px;
+}
+
+.abaout-me p {
+    line-height: 1.6;
+    color: #555;
+} 
+
+.sidebar-title{
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    padding: 10px;
+    border-bottom: 1px dashed #ddd;
+}
+
+.contact-section{
+    padding: 40px;
+    background-color: #fdfdfd;
+    border-top: 1px solid #eee;
+}
+
+.contact-form{
+    max-width: 600px;
+    margin: center;
+}
+
+.form-group{
+    margin-bottom: 20px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.main-footer{
+    padding: 20px 40px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+}
